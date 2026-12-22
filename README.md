@@ -17,6 +17,6 @@ Features:
 - Database management
 
 Project Type:
-Cyber Security Internship Project
+Cyber Security Internship Project,
 Author:
 Spandana Sesham
